@@ -5,7 +5,7 @@ Final-year **Software Engineering** student at the **University of Seville (ETSI
 - **Main Stack:** `Python` (`FastAPI`, `Flask`, `Scikit-learn`, `NetworkX`, `Pandas`) · `Java` (`Spring Boot`, `Spring MVC`, `JPA/Hibernate`) · `TypeScript` / `React` / `React Native`
 - **Databases, QA & DevOps:** `PostgreSQL` (`Supabase`), `MySQL`, `MariaDB`, `MongoDB`, `Neo4j`, `Docker`, `GitHub Actions`, `SonarQube`, `pytest`, `Selenium`, `Locust`
 - **Upcoming Bachelor's Thesis (TFG):** Distributed architecture for acoustic feature extraction and dynamic graph-based music recommendation
-- **Languages:** Spanish (Native), Romanian (Native), English (Estimated B2)
+- **Languages:** Spanish (Native), Romanian (Native), English (Estimated C1)
 - **Connect:** [LinkedIn](https://www.linkedin.com/in/rares-nicolae-petre/) · `raresacademic@gmail.com`
 
 ---
